@@ -1,5 +1,5 @@
 # Equipe de IA do CONVERGE
-Nove perfis de agentes portáteis e nove skills de projeto. Agentes são declarações locais de especialidade; não ficam trabalhando sozinhos. O orquestrador usa decisão humana, GDD, roadmap e QA. Invoke quando houver benefício, sem delegar cada microtarefa. Se o harness não suportar perfis, leia a skill do papel diretamente.
+Nove perfis de agentes portáteis e nove skills de projeto. Agentes são declarações locais de especialidade; não ficam trabalhando sozinhos. O orquestrador usa decisão humana, GDD, roadmap e QA. Invoke quando houver benefício, sem delegar cada microtarefa. Se o harness não suportar a arquitetura aprovada, mantenha HOLD e informe.
 
 | Agente | Skill | Missão |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ Nove perfis de agentes portáteis e nove skills de projeto. Agentes são declara
 | [converge_qa](../../.codex/agents/converge-qa.toml) | [converge-qa](../../.agents/skills/converge-qa/SKILL.md) | QA, avaliação humana, otimização e controle de aceite. |
 | [converge_research](../../.codex/agents/converge-research.toml) | [converge-research](../../.agents/skills/converge-research/SKILL.md) | Consultor obrigatório de pesquisa e aceite: cruza acordos, GDD, fontes, testes e risco. |
 
-Primeira leitura: AGENTS.md, GDD, ROADMAP, QA_ACEITE, HANDOFF e decisões. Pesquisa obrigatória para decisões relevantes ou revisão de marco, não para cada patch. O produtor decide e registra, Codex implementa apenas quando solicitado. Nenhum perfil tem modelo fixo, de forma a permitir modelos econômicos quando adequados.
+Primeira leitura: AGENTS.md, GDD, ROADMAP, QA_ACEITE, HANDOFF e decisões. Pesquisa obrigatória para decisões relevantes ou revisão de marco, não para cada patch. O produtor decide e registra, Codex implementa apenas quando solicitado. Supervisor Sol médio Standard; oito especialistas Luna 5.6 baixo Standard. Máximo dois ativos. Leia [orquestração e receitas](ORQUESTRACAO_SUPERVISIONADA.md) e [estado](STATUS_TRABALHADORES.md). Runtime ainda não validado; produção aguarda autorização.
 
 ## Memória e histórico
 - [Memórias por perfil](MEMORIAS.md): contexto durável e próxima atuação de cada agente.

@@ -6,3 +6,5 @@ Registro por lote: `C-ID | decisão | HEAD | alteração | teste e evidência | 
 Histórico e memória obrigatória para continuidade: [histórico do produto](HISTORICO.md), [memórias por agente](agentes/MEMORIAS.md), [histórico da equipe](agentes/HISTORICO.md). Não repetir pesquisa já consolidada.
 
 29/12, 15h09: [catálogo e distribuição por agentes](../Converge_concepts/README.md) incorporados à leitura obrigatória. 12 JPGs inspecionados, 11 únicos, 1 referência reprovada; sem implementação. C0 continua aguardando autorização. Na primeira produção, consultar referências do lote, usar CV-C IDs e comprovar aplicação; sem alterar o núcleo ou adiantar arte.
+
+29/12, 19h18: orquestração econômica preparada: [supervisor e receitas dos oito especialistas](agentes/ORQUESTRACAO_SUPERVISIONADA.md), [estado HOLD](agentes/STATUS_TRABALHADORES.md). Sem trabalho de produção; preflight futuro somente após autorização e disponibilidade de quota.

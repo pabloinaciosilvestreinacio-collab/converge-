@@ -23,3 +23,5 @@ Escreva uma nova entrada por mudança de requisito, milestone ou decisão técni
 
 ## 29/12, 15h09 — Acervo de conceitos
 Upload 6a50d2c4e00f12fd7e6e8cad30940f377f99ae31; revisadas 12 imagens, 11 únicas, incluindo uma reprovada; 9 recortes por agente, skills e perfis vinculados, leitura e evidências obrigatórias. [Catálogo](../Converge_concepts/README.md). Originais preservados e excluídos da importação. Nenhuma mudança de código/runtime.
+
+| 29/12, 19h18 | Organização econômica de agentes | Supervisor Sol médio, oito especialistas Luna baixo, no máximo dois ativos; HOLD sem produção autorizada. |
