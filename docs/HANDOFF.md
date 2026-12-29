@@ -2,3 +2,5 @@
 Estado inicial: fundação documental, sem jogo, código, mapa jogável, build ou animação integrada. Conceitos visuais externos são referências, não assets aprovados definitivamente. Repositório dedicado e sem dependência de Dead Case. Próxima tarefa elegível C0: iniciar Godot 4 em branch de produção, input/câmera FPS, arena cinza e teste real; só após autorização de início de produção. Não fazer campanha, loja, ranking, expansão de modos ou importar arte em massa.
 
 Registro por lote: `C-ID | decisão | HEAD | alteração | teste e evidência | estado | próximo passo | bloqueio`. Atualizar ao retomar/encerrar; não reescrever GDD por conveniência.
+
+Histórico e memória obrigatória para continuidade: [histórico do produto](HISTORICO.md), [memórias por agente](agentes/MEMORIAS.md), [histórico da equipe](agentes/HISTORICO.md). Não repetir pesquisa já consolidada.

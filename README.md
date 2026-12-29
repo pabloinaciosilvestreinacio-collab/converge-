@@ -10,6 +10,6 @@ Este é o repositório dedicado ao CONVERGE; não é o Dead Case. A meta inicial
 - [Roadmap](docs/ROADMAP.md): etapas, dependências e gates de qualidade.
 - [Direção de arte](docs/DIRECAO_DE_ARTE.md) e [brief do Flow](docs/BRIEF_FLOW.md).
 - [Engenharia](docs/ENGENHARIA.md), [testes](docs/QA_ACEITE.md), [pesquisa](docs/PESQUISA.md).
-- [Mapa de agentes e skills](docs/agentes/README.md).
+- [Mapa de agentes e skills](docs/agentes/README.md), [histórico](docs/HISTORICO.md), [memórias de agentes](docs/agentes/MEMORIAS.md).
 
 A proposta deve ser validada com jogo real e playtests; conceitos visuais não são implementação. Nome provisório, disponibilidade de marca ainda não verificada. Não há licença de redistribuição concedida para material de terceiros.

@@ -14,3 +14,8 @@ Nove perfis de agentes portáteis e nove skills de projeto. Agentes são declara
 | [converge_research](../../.codex/agents/converge-research.toml) | [converge-research](../../.agents/skills/converge-research/SKILL.md) | Consultor obrigatório de pesquisa e aceite: cruza acordos, GDD, fontes, testes e risco. |
 
 Primeira leitura: AGENTS.md, GDD, ROADMAP, QA_ACEITE, HANDOFF e decisões. Pesquisa obrigatória para decisões relevantes ou revisão de marco, não para cada patch. O produtor decide e registra, Codex implementa apenas quando solicitado. Nenhum perfil tem modelo fixo, de forma a permitir modelos econômicos quando adequados.
+
+## Memória e histórico
+- [Memórias por perfil](MEMORIAS.md): contexto durável e próxima atuação de cada agente.
+- [Histórico de atuação](HISTORICO.md): registro append-only de trabalho e prova.
+- [Histórico do produto](../HISTORICO.md), [decisões](../DECISOES.md), [handoff](../HANDOFF.md).
