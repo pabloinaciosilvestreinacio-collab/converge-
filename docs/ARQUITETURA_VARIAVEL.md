@@ -7,3 +7,5 @@ Aprovado em conceito por Pablo em 29/12/2026. Referência visual: plantas de FPS
 - Sinalização de passagem aberta/fechada legível sem depender somente da cor, colisão coerente com visual, estado replicado no servidor, reset determinístico.
 - Primeira hipótese: duas duplas de portas, uma de cada dupla aberta, quatro presets, nomes neutros, sem cópia de outros jogos. Testar no laboratório antes de integrar ao loop Circuito.
 - Aceite: teste automático de conectividade e colisões em cada estado, playtest cego por ambos lados, diferença real de percurso, sem softlocks, benchmark no PC alvo. Separar evidências técnicas de aceite artístico.
+
+D09: Meridian clássico deve ter A e B, sem terceiro bombsite. Meio é área de circulação. Manter as quatro configurações de conexões; não copiar layout de referência. Alargar o espaço para movimentação de 2v2 até 5v5. Aceite competitivo por playtest, não só conectividade.

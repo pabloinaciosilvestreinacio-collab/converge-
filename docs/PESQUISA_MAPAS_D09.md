@@ -1,0 +1,11 @@
+# D09 — estudo de mapas e aplicação em Meridian
+29/12/2026 | Pablo pediu dois bombsites, mais espaço entre corredores, e personagem após a revisão.
+
+## Estudo primário
+- [Riot — nascimento de Ascent](https://playvalorant.com/pt-br/news/dev/o-nascimento-do-ascent/): iterações em caixa cinza, validação das larguras e das distâncias, direção de arte depois da validação; hierarquia visual diferencia objetivos e rotas. Aplicação: dois pontos A/B, centro neutro, maiores zonas de circulação. Não copiar a planta ou a arte.
+- [Riot — Lotus](https://playvalorant.com/en-us/news/dev/lotus-unearthing-valorants-lost-city/): passagens e rotas de conexão prototipadas antes da arte; o design avalia fluidez, e sinais de estado precisam ser claros. Aplicação: quatro presets D08 de alteração pré-rodada, alternativas e sinalização. Não copiar portas ou a temática.
+- [Ubisoft — Map Rework Philosophy](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/5jByh7fv1VJuvR3cwx2XmB/map-rework-philosophy): melhorias no fluxo e alternativas de circulação, alterações pequenas ou amplas conforme evidência. Aplicação: revisar a circulação de Meridian sem trocar a identidade inteira.
+- [Ubisoft Toronto — Modernizing Maps](https://toronto.ubisoft.com/behind-the-wall-modernizing-maps-in-rainbow-six-siege-x/): legibilidade, temas distintos, custo de luz e sombras, materiais que comunicam função. Aplicação: marcos e sinalização com contraste, preservar leitura e orçamento gráfico.
+
+## Hipótese de revisão
+30% de ampliação horizontal do blockout, de 50×40 para 65×52 m de extensão; conectores de 4 para 5,2 m nominais. Altura intacta. 10 posições de spawn provisórias. Exatamente dois objetivos A/B no mapa clássico; manter geometria central como referência de navegação e testar com 2, 3 e 5 jogadores por lado. Estes valores são do protótipo, não medidas copiadas nem garantia de equilíbrio. Verificar 10×2×4 = 80 pares de caminhos e 16 ensaios físicos; obter feedback humano, evitar corredores que pareçam vazios, avaliar escala e circulação antes de acabamento. Próxima frente de arte: personagem próprio, cartunesco adulto e silhueta legível, respeitando conceito e modularidade; sem copiar personagens ou nomes existentes.

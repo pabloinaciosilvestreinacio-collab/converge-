@@ -11,3 +11,5 @@
 Mudanças posteriores: acrescentar data, dono, evidência, decisão substituída e risco; não apagar decisões.
 
 | D08 | 2026-12-29 | Arquitetura: alterações de conexões do mapa escolhidas antes de cada rodada; mapa irregular e rotas alternativas. | Conceito aprovado; regras e balanceamento a testar |
+
+| D09 | 2026-12-29 | Meridian clássico: exatamente dois bombsites A/B, centro sem objetivo, corredores e distâncias espaciais ampliados; preservar alterações pré-rodada; depois partir para personagem. | Acordado |
