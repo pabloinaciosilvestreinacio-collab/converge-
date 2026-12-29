@@ -10,3 +10,5 @@ Oito imagens do usuário observadas, incluindo palma/dorso, vista oblíqua, mão
 - Godot 4.8 headless importou ambos; 22 ossos e canal do dedo médio muda no clipe (2/2 verificações). Não é avaliação de performance nem de contato visual/colisão.
 - Board real de quatro renders e MP4 72 frames entregues por anexo ao usuário, pacote CONVERGE_Hand_V04_Editable.zip (SHA256 f08c3f22cfca0d821b22328888a4895b9006f83297e44c147f5befceb26d13f6).
 - **Não aprovado artisticamente; não integrar como final.** Luva necessita mais acabamento, pose de contato com objeto ainda não validada. Não alegar física, animação de gameplay ou mãos completas de primeira pessoa. Validar antes de prosseguir e manter C0–C2 como prioridade exclusiva da próxima janela Codex.
+
+Feedback 20h58: Pablo respondeu “Uou me surpreendeu” ao board/vídeo. Primeira reação visual positiva à base; preservar V04 em vez de retornar aos modelos V03.1. Não tratar como aprovação final de luva/contato/animacões de equipamentos.
