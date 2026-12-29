@@ -10,3 +10,5 @@ Histórico e memória obrigatória para continuidade: [histórico do produto](HI
 29/12, 19h18: orquestração econômica preparada: [supervisor e receitas dos oito especialistas](agentes/ORQUESTRACAO_SUPERVISIONADA.md), [estado HOLD](agentes/STATUS_TRABALHADORES.md). Sem trabalho de produção; preflight futuro somente após autorização e disponibilidade de quota.
 
 29/12, 19h39: Pablo autoriza início de CONVERGE na próxima liberação do Codex; DEAD CASE pausado. Vértice V02 foi rejeitado por simplicidade visual/topológica. D08 passa a ser requisito de Arquitetura do jogo. Meridian está em construção isolada, ainda não aprovado; manter C0–C2 prioritários e consumir o mínimo de quota. [Contrato D08](ARQUITETURA_VARIAVEL.md).
+
+29/12, 19h42: Meridian D08: [laboratório e resultados](LAB_MERIDIAN_D08.md). Modelo editável e visualizador Godot isolado entregues a Pablo; 72/72 caminhos raster, 16/16 colisões/travessias no Godot. Não aprovado como mapa final nem integrado. C0–C2 permanecem prioritários; usar como candidato e não reinterpretar D08.
