@@ -23,3 +23,7 @@ Referência visual de VALORANT: mãos naturais e legíveis, dedos distinguíveis
 2. Diferenciar movimento principal e aditivos discretos; variar ritmo e assentamento por item; nenhuma câmera tremendo por efeito visual. Nunca modificar gameplay ou timing de estados para maquiar um problema artístico.
 3. Checar arte em 720p e 1080p, FOVs distintos, comparação V03/V03.1, teste de desconforto, clipes a 30/60 FPS reais. Medir FPS/p95 e memória do PC alvo quando houver execução gráfica disponível.
 4. Não afirmar contato físico, ausência de interpenetração ou qualidade comercial a partir de teste de topologia. Os modelos ainda são simplificados e a avaliação visual do supervisor continua crítica. Apenas integrar em produção após C0–C2 com aprovação de Pablo e uma prova visual no motor.
+
+
+## Revisão visual de Pablo — 29/12, 20h50
+**V03.1 reprovada artisticamente.** Modelos, mãos, contato aparente e animações não atendem à referência visual. As 8 imagens enviadas mostram palma/dorso humanos, vista oblíqua e contato com objeto cotidiano, além de conceitos de luvas estilizadas e enquadramento FPS. Manter as versões anteriores somente como histórico técnico, não como candidato visual final. Reconstruir a base humana em malha contínua (palma/dorso e dedos proporcionais, polegar natural, articulações e punho contínuos), validar poses neutras e deformações em close, depois criar acabamento estilizado original CONVERGE. Não copiar modelos, personagens ou animações comerciais. Exigir evidência visual antes de promover candidato; C0–C2 permanecem prioritários.
