@@ -34,3 +34,5 @@ Histórico e memória obrigatória para continuidade: [histórico do produto](HI
 
 ## Revisão visual de Pablo — 29/12, 20h50
 **V03.1 reprovada artisticamente.** Modelos, mãos, contato aparente e animações não atendem à referência visual. As 8 imagens enviadas mostram palma/dorso humanos, vista oblíqua e contato com objeto cotidiano, além de conceitos de luvas estilizadas e enquadramento FPS. Manter as versões anteriores somente como histórico técnico, não como candidato visual final. Reconstruir a base humana em malha contínua (palma/dorso e dedos proporcionais, polegar natural, articulações e punho contínuos), validar poses neutras e deformações em close, depois criar acabamento estilizado original CONVERGE. Não copiar modelos, personagens ou animações comerciais. Exigir evidência visual antes de promover candidato; C0–C2 permanecem prioritários.
+
+29/12, 20h58: [LAB mão V04](LAB_HAND_ANATOMY_V04.md): novo recorte MakeHuman CC0, 22 ossos, 3436 triângulos e 15 canais de dedos. Dois GLB importados no Godot e gesto neutro comprovado; pacote/board/vídeo enviados. Não é contato validado, gameplay ou aprovação visual. V03.1 reprovada; manter C0–C2 prioritários.
