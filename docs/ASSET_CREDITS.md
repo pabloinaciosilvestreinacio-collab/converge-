@@ -1,0 +1,2 @@
+# Licenças e créditos de assets
+Ainda não há asset adquirido ou integrado. Registrar cada item antes de uso: ID, descrição, autor/fonte e URL, licença e data de conferência, uso comercial e redistribuição permitidos, atribuição, modificações, escala/rig, tamanho, status candidato/teste/integrado/aprovado e evidência. Conceitos do Flow são ilustrações de referência; garantir autorização antes de publicar. Não incluir material de outros jogos ou licenças ambíguas.

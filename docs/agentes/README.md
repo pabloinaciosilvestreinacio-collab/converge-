@@ -1,0 +1,16 @@
+# Equipe de IA do CONVERGE
+Nove perfis de agentes portáteis e nove skills de projeto. Agentes são declarações locais de especialidade; não ficam trabalhando sozinhos. O orquestrador usa decisão humana, GDD, roadmap e QA. Invoke quando houver benefício, sem delegar cada microtarefa. Se o harness não suportar perfis, leia a skill do papel diretamente.
+
+| Agente | Skill | Missão |
+| --- | --- | --- |
+| [converge_production](../../.codex/agents/converge-production.toml) | [converge-production](../../.agents/skills/converge-production/SKILL.md) | Ciclo de produção e coordenação de lotes do CONVERGE. |
+| [converge_game_design](../../.codex/agents/converge-game-design.toml) | [converge-game-design](../../.agents/skills/converge-game-design/SKILL.md) | Game design, Circuito, kits modulares e equilíbrio de rodadas. |
+| [converge_gameplay](../../.codex/agents/converge-gameplay.toml) | [converge-gameplay](../../.agents/skills/converge-gameplay/SKILL.md) | Engenharia Godot de controles FPS, estados e interação do jogo. |
+| [converge_netcode](../../.codex/agents/converge-netcode.toml) | [converge-netcode](../../.agents/skills/converge-netcode/SKILL.md) | Arquitetura multiplayer do jogo, autoridade e sincronização. |
+| [converge_level_design](../../.codex/agents/converge-level-design.toml) | [converge-level-design](../../.agents/skills/converge-level-design/SKILL.md) | Level design competitivo, blockout e arte ambiental de mapa. |
+| [converge_art_animation](../../.codex/agents/converge-art-animation.toml) | [converge-art-animation](../../.agents/skills/converge-art-animation/SKILL.md) | Arte 3D, rigs, animações, importação e licenças. |
+| [converge_ux_audio](../../.codex/agents/converge-ux-audio.toml) | [converge-ux-audio](../../.agents/skills/converge-ux-audio/SKILL.md) | UX e HUD competitivo, acessibilidade, fluxo de lobby e áudio original. |
+| [converge_qa](../../.codex/agents/converge-qa.toml) | [converge-qa](../../.agents/skills/converge-qa/SKILL.md) | QA, avaliação humana, otimização e controle de aceite. |
+| [converge_research](../../.codex/agents/converge-research.toml) | [converge-research](../../.agents/skills/converge-research/SKILL.md) | Consultor obrigatório de pesquisa e aceite: cruza acordos, GDD, fontes, testes e risco. |
+
+Primeira leitura: AGENTS.md, GDD, ROADMAP, QA_ACEITE, HANDOFF e decisões. Pesquisa obrigatória para decisões relevantes ou revisão de marco, não para cada patch. O produtor decide e registra, Codex implementa apenas quando solicitado. Nenhum perfil tem modelo fixo, de forma a permitir modelos econômicos quando adequados.

@@ -1,0 +1,12 @@
+# Godot generated files
+.godot/
+.import/
+export/
+build/
+*.tmp
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

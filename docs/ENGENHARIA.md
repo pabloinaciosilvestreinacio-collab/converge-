@@ -1,0 +1,8 @@
+# Engenharia de protótipo
+Direção inicial a validar: Godot 4.x, GDScript, renderer Compatibility, PC Windows, gamepad/teclado e mouse. Primeiro projeto mínimo sem plugin pesado, arena blockout, controles e estado de partida. Alvo ambicioso 720p/60 FPS; piso experimental 30, medir CPU/GPU/memória/frametime e separar headless de captura. PC de entrada é requisito, não garantia de desempenho.
+
+- Estruture cenas/recursos de jogador, mapa, match, módulos, HUD e testes sem singleton desnecessário. Inputs em InputMap, estados previsíveis, sinais/eventos de UI. Controle, câmera e animação separados; uma fonte de velocidade e colisão, não mover duas vezes.
+- Modelagem 3D: escala coerente, originais ou licença conferida, rigs compatíveis, materiais leves. Não incluir assets complexos antes de aprovar em cena padrão. Visualização do item nunca controla regra.
+- Dados de módulos e rodada configuráveis. Valide estado/custo/slots, proprietário, transições, partida e reconexão. Não confie em dados do cliente para resultado de jogo. Primeiro servidor local autorizado e lobbies privados, nenhuma promessa de infraestrutura pública ou anti-cheat infalível.
+- Rede: inicialize com 2 clientes e testes replicáveis de ping/perda; registre divergência, ordem dos eventos, desconexão, reinício, autoridade e prevenção de estado inválido. Não implante serviço ou colete dados pessoais sem autorização.
+- QA: entrada real e regressão de partida, versão/commit e máquina identificada sem dados pessoais. Automação ajuda regressão, mas não aprova diversão ou arte. Exporte build padrão somente quando houver jogo com teste.
