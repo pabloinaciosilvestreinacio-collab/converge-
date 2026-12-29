@@ -14,3 +14,7 @@ Histórico e memória obrigatória para continuidade: [histórico do produto](HI
 29/12, 19h42: Meridian D08: [laboratório e resultados](LAB_MERIDIAN_D08.md). Modelo editável e visualizador Godot isolado entregues a Pablo; 72/72 caminhos raster, 16/16 colisões/travessias no Godot. Não aprovado como mapa final nem integrado. C0–C2 permanecem prioritários; usar como candidato e não reinterpretar D08.
 
 29/12, 19h49: Pablo solicitou **somente dois bombsites A/B** no Meridian, mais espaço entre corredores e pesquisa de mapas competitivos; próxima frente depois dessa revisão = personagem estilizado original. Ver [pesquisa aplicada](PESQUISA_MAPAS_D09.md). Não usar Meridian antigo com três objetivos para o mapa clássico. Circuito segue documentado como modo experimental independente, não confirmar formato final sem teste.
+
+29/12, 19h55: Pablo gostou da revisão Meridian V3 (A/B, corredores ampliados) e autorizou laboratório de personagens. Aceite visual da direção do mapa não comprova balanceamento nem integração; manter validação real pendente.
+
+29/12, 20h01: [Laboratório de operadores V01](LAB_OPERADORES_V01.md). Dois modelos originais editáveis foram entregues, GLBs importaram com 15 ossos e uma malha cada; arte **rascunho, não aprovada**. Não importar como personagens definitivos nem adiantar C5 sobre C0–C2. Próxima revisão deve melhorar escultura facial, cabelo, roupa e diferenciação de silhueta; validar deformação em animações e modo FPS. Pacote entregue separadamente a Pablo.
