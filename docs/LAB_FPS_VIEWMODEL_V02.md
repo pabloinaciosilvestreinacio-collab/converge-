@@ -17,3 +17,5 @@ V01 não aprovada: dedos não eram visíveis; mão aparentava não segurar o obj
 4. Teste de transições, redução de movimento, captura real do motor e teste humano antes de aceite. Revisão artística obrigatória do Pablo.
 
 C0–C2 continuam prioritários na produção; reaproveitar o laboratório somente onde ajuda C0/C1. C5 não deve virar remodelagem prematura nem consumir a janela de Codex antes de fundação jogável. DEAD CASE continua separado.
+
+29/12, 20h35: Pablo REPROVOU a V02 artisticamente. A Shard continua parecendo deitada e o contato de mãos ainda não convence; resultado distante do padrão visual de um FPS comercial como referência VALORANT. Não integrar V01/V02 como arte final; preservar só evidência de protótipo e arquitetura técnica. V03 deve abandonar falanges segmentadas/visualmente robóticas, usar malha de luvas/mãos contínua, proporção humana, materiais foscos, pose e framing originais convincentes. Revisão de Shard e Longform primeiro; nenhum teste técnico substitui aprovação de imagem e movimento. C0–C2 mantidos.
