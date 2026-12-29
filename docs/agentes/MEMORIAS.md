@@ -14,3 +14,5 @@ Fonte de continuidade compartilhada. Este arquivo registra conhecimento específ
 | converge_research | Consultar o conhecimento registrado antes de decisões relevantes. Estudar fontes primárias, validar licenças e confrontar requisitos com prova. Não copiar conteúdo protegido, nem fazer ranking/loja e expansão prematura. | Avaliar marcos e decisões sem travar produção. |
 
 Toda tarefa relevante registra agente, C-ID, fonte, SHA, decisão, teste, estado e próximo passo no histórico, mesmo em troca de modelo/harness. Cada agente lê sua skill local, o contrato de aceite e a memória aplicável; o orquestrador integra.
+
+- Acervo enviado em 29/12: [catálogo por agente](../../Converge_concepts/README.md). 11 pranchas únicas; CV-C03 é a direção realista rejeitada, CV-C07 duplicata de 08, CV-C10 é referência do núcleo de kits. Cada papel consulta seu índice, preservando GDD, estágio do roadmap e restrições.

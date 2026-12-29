@@ -6,3 +6,7 @@ Identificadores de personagens 01–04 até nomes próprios serem escolhidos e c
 **Pacote mínimo:** 2 operadores com rig compartilhado e variações de cores; braços e mãos 1P; props virtuais cosméticos (pistola, rifle, faca), quatro módulos, terminal com três estados, parede/piso/escada/porta/pilar/caixas/guarda-corpo/passarela, placas, luzes e decoração. Animação: idle, caminhada, corrida, agachar, salto, equipar, ações de combate virtual, recarga, interação e ativação de módulo. Teste de transição/contato em cena padrão; não avalie apenas pose neutra. Materiais/LOD medidos no alvo.
 
 A interface usa tipografia clara, cartões planos, iconografia vetorial original, dois slots e custo visível; não armadura sci-fi genérica nem interface copiada. HUD compacto: jogadores, tempo/placar, minimapa, saúde, munição virtual, módulos e indicação do objetivo. Provar 720p e configurações de contraste.
+
+## Referências do acervo
+
+[Catálogo curado](../Converge_concepts/README.md) e [recorte de arte/animação](../Converge_concepts/por-agente/art-animation.md). CV-C03 realista permanece reprovada; CV-C01/02/06 fornecem poses/vistas, não a roupa final. CV-C10/12 definem ideias de forma/sinalização de módulos/objetivos; regem GDD e decisões. Nada na prancha substitui aprovação visual humana.

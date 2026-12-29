@@ -11,3 +11,7 @@ A aprovação requer evidência proporcional à mudança. Estado de cada C0–C8
 
 ## Playtest
 4–6 pessoas primeiro, sem explicar a solução antecipadamente. Observar tempo de tutorial, compreensão do objetivo, decisões e troca de kit, rounds completos, equilíbrio de escolhas, fricção, repetição voluntária e motivos. Coletar apenas informações necessárias e com consentimento. Testar modos separadamente antes de fragmentar filas.
+
+## Aplicação dos conceitos
+
+Use os [gates por referência](../Converge_concepts/por-agente/qa.md); informe CV-C IDs consultados, eventual desvio de conceito, imagem/execução comparável e resultado real. Não considerar conceito, render isolado ou texto da ferramenta prova de build/jogabilidade. C7 contínuo.

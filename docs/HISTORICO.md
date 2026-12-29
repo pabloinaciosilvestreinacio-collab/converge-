@@ -20,3 +20,6 @@ Registro de trabalho portátil. Horários de 29/12/2026 referem-se às sessões 
 
 ## Continuidade
 Escreva uma nova entrada por mudança de requisito, milestone ou decisão técnica com data, ID C, decisão, SHA, evidência verificável, resultado e próxima ação. Use DECISOES.md para decisões normativas e HANDOFF.md para estado atual. Não apague tentativas rejeitadas: elas evitam repetição. Registros de mídia e arquivos privados só podem ser publicados se autorizados.
+
+## 29/12, 15h09 — Acervo de conceitos
+Upload 6a50d2c4e00f12fd7e6e8cad30940f377f99ae31; revisadas 12 imagens, 11 únicas, incluindo uma reprovada; 9 recortes por agente, skills e perfis vinculados, leitura e evidências obrigatórias. [Catálogo](../Converge_concepts/README.md). Originais preservados e excluídos da importação. Nenhuma mudança de código/runtime.

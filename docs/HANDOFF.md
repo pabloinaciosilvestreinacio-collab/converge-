@@ -4,3 +4,5 @@ Estado inicial: fundação documental, sem jogo, código, mapa jogável, build o
 Registro por lote: `C-ID | decisão | HEAD | alteração | teste e evidência | estado | próximo passo | bloqueio`. Atualizar ao retomar/encerrar; não reescrever GDD por conveniência.
 
 Histórico e memória obrigatória para continuidade: [histórico do produto](HISTORICO.md), [memórias por agente](agentes/MEMORIAS.md), [histórico da equipe](agentes/HISTORICO.md). Não repetir pesquisa já consolidada.
+
+29/12, 15h09: [catálogo e distribuição por agentes](../Converge_concepts/README.md) incorporados à leitura obrigatória. 12 JPGs inspecionados, 11 únicos, 1 referência reprovada; sem implementação. C0 continua aguardando autorização. Na primeira produção, consultar referências do lote, usar CV-C IDs e comprovar aplicação; sem alterar o núcleo ou adiantar arte.

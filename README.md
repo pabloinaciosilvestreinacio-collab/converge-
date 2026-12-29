@@ -13,3 +13,7 @@ Este é o repositório dedicado ao CONVERGE; não é o Dead Case. A meta inicial
 - [Mapa de agentes e skills](docs/agentes/README.md), [histórico](docs/HISTORICO.md), [memórias de agentes](docs/agentes/MEMORIAS.md).
 
 A proposta deve ser validada com jogo real e playtests; conceitos visuais não são implementação. Nome provisório, disponibilidade de marca ainda não verificada. Não há licença de redistribuição concedida para material de terceiros.
+
+## Conceitos visuais
+
+[Catálogo organizado por agente](Converge_concepts/README.md): 12 arquivos, 11 imagens únicas, uma rejeitada como alvo visual. Leitura obrigatória dos conceitos pertinentes e registro de aplicação.

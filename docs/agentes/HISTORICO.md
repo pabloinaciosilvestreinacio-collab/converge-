@@ -4,3 +4,5 @@
 2026-12-29 — Memória de longo prazo e histórico por papel consolidado. Revisões futuras acrescentam uma linha por trabalho executado, não criam agentes duplicados nem declaram presença de execução autônoma.
 
 Formato: data | papel | C-ID | tarefa / decisão | SHA | prova | estado | próxima ação. Consulte ../HISTORICO.md para evolução geral do produto, MEMORIAS.md para conhecimento específico e ../HANDOFF.md para retomada.
+
+2026-12-29 — Curadoria visual do upload 6a50d2c4e00f12fd7e6e8cad30940f377f99ae31: inspecionadas 12 imagens, 11 únicas, referência de estilo reprovada sinalizada. 9 recortes vinculados aos 9 perfis/skills, leitura obrigatória e prova CV-C. Não foi invocado Codex de produção, código/build não alterados.

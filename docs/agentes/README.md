@@ -19,3 +19,7 @@ Primeira leitura: AGENTS.md, GDD, ROADMAP, QA_ACEITE, HANDOFF e decisões. Pesqu
 - [Memórias por perfil](MEMORIAS.md): contexto durável e próxima atuação de cada agente.
 - [Histórico de atuação](HISTORICO.md): registro append-only de trabalho e prova.
 - [Histórico do produto](../HISTORICO.md), [decisões](../DECISOES.md), [handoff](../HANDOFF.md).
+
+## Conceitos por perfil
+
+[Catálogo mestre e índices por agente](../../Converge_concepts/README.md). Cada skill e perfil deve consultar os conceitos pertinentes e registrar IDs e prova. Os agentes não estão executando automaticamente; aplicar no próximo lote autorizado.
