@@ -8,3 +8,5 @@ Histórico e memória obrigatória para continuidade: [histórico do produto](HI
 29/12, 15h09: [catálogo e distribuição por agentes](../Converge_concepts/README.md) incorporados à leitura obrigatória. 12 JPGs inspecionados, 11 únicos, 1 referência reprovada; sem implementação. C0 continua aguardando autorização. Na primeira produção, consultar referências do lote, usar CV-C IDs e comprovar aplicação; sem alterar o núcleo ou adiantar arte.
 
 29/12, 19h18: orquestração econômica preparada: [supervisor e receitas dos oito especialistas](agentes/ORQUESTRACAO_SUPERVISIONADA.md), [estado HOLD](agentes/STATUS_TRABALHADORES.md). Sem trabalho de produção; preflight futuro somente após autorização e disponibilidade de quota.
+
+29/12, 19h39: Pablo autoriza início de CONVERGE na próxima liberação do Codex; DEAD CASE pausado. Vértice V02 foi rejeitado por simplicidade visual/topológica. D08 passa a ser requisito de Arquitetura do jogo. Meridian está em construção isolada, ainda não aprovado; manter C0–C2 prioritários e consumir o mínimo de quota. [Contrato D08](ARQUITETURA_VARIAVEL.md).

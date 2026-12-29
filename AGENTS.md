@@ -20,3 +20,6 @@ Não execute ação fora do escopo ou compra/serviço externo sem autorização.
 ## Acervo visual obrigatório por agente
 
 O [catálogo Converge_concepts](Converge_concepts/README.md) dá os IDs CV-C e links aos índices de cada um dos nove perfis. Antes de qualquer lote, leia o catálogo e abra as pranchas pertinentes ao papel. Inclua IDs no briefing de agentes e registro de aceite, seja qual for o harness. Preserve originais, ignore duplicata CV-C07, mantenha CV-C03 apenas como exemplo de estilo reprovado, e use CV-C10 + GDD para os quatro módulos. Não confunda imagens ilustrativas com código ou arte 3D. Decisões humanas, GDD e roadmap prevalecem; não iniciar produção antes de autorização nem deslocar C0–C2 por arte. As imagens de referência não entram na build. Consulte origin/main se uma frente não tiver o acervo.
+
+## D08 — arquitetura variável obrigatória
+Ler [contrato de arquitetura](docs/ARQUITETURA_VARIAVEL.md) no lote de mapa/rodada. Incorporar configurações ao loop C2 e geometria C4. Vértice V02 rejeitado pelo usuário como layout simplista, não integrar como mapa final. Não confundir laboratório com produção.

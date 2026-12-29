@@ -12,3 +12,5 @@
 | C8 | Expansão | 5v5, modo clássico, outros mapas e elenco. | C2–C7 provados; demanda real, custo e manutenção viáveis. |
 
 Ordem: C0–C2 primeiro; C7 contínuo; C3 após loop mínimo, C4/C5/C6 só no necessário para validar e depois acabamento. Não cancelar requisitos por adiar. Antes de C8, revisar riscos de fragmentar jogadores. Nenhuma entrega de arte substitui a jogabilidade. As primeiras tarefas devem ser pequenos lotes reversíveis e documentados.
+
+D08 obrigatório em C2: estado de configuração pré-rodada consistente em todos os clientes; C4: mapa irregular original, múltiplas conexões e validação de todas as combinações; C7: rota alcançável, colisão, reset, legibilidade e teste humano por configuração.

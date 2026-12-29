@@ -24,3 +24,6 @@ O jogador escolhe pela configuração, não pelo personagem. Sem poderes exclusi
 
 ## Critérios de diversão
 O jogador consegue explicar objetivos sem manual, entende por que perdeu, identifica módulo ativo, aprende com a rodada, reconfigura kit por escolha e quer jogar de novo. Evitar complexidade artificial, espera prolongada, feedback obscuro e disparidades visuais. Medir em testes cegos gravados com consentimento; não inventar retenção.
+
+## D08 — Arquitetura variável
+Antes da rodada, equipes escolhem configurações que alteram conexões físicas (portas e passagens). As mudanças são perceptíveis, com estados discretos e rota alternativa; trava durante a rodada. Ver [contrato de projeto](ARQUITETURA_VARIAVEL.md). Escolha de equipes, empate e orçamento ainda são hipóteses. Não consolidar regras antes de playtest.

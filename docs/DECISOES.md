@@ -9,3 +9,5 @@
 | D06 | 2026-12-29 | Primeiro blockout local Godot 4, foco na jogabilidade, depois rede e acabamento. | Recomendação inicial |
 | D07 | 2026-12-29 | Repositório independente com agentes especializados e skills de produção. | Acordado |
 Mudanças posteriores: acrescentar data, dono, evidência, decisão substituída e risco; não apagar decisões.
+
+| D08 | 2026-12-29 | Arquitetura: alterações de conexões do mapa escolhidas antes de cada rodada; mapa irregular e rotas alternativas. | Conceito aprovado; regras e balanceamento a testar |
