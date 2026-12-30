@@ -40,3 +40,11 @@ Pablo pediu prosseguir. Mantida a anatomia V04. Laboratório isolado de controle
 - Três GLBs estáticos exportados; Godot 4.8 Compatibility: 3/3 importações com geometria decorativa (7 MeshInstance3D por asset). Render Blender entregue; ZIP com GLBs, scripts e licenças entregues. Não houve teste de gameplay, animações dessas variantes, nem desempenho.
 - Próxima avaliação artística: exterior mais autoral e moderno, não mero recolor; ver especialmente a pistola clássica. Ensaio extra de emblemas facetados permanece experimental, não integrado.
 - Codex e retomada automática continuam pausados. Nenhum trabalho de produção alterado; manter C0–C2.
+
+
+## V10 — Escultura visual (29/12, 21h56 Fortaleza)
+Pablo explicitou que V9 parece PNG aplicado e requer redefinição real das formas, inspirada nas referências fornecidas. V10 trabalha exclusivamente como arte digital de videogame: deformação estética de malhas-base, substituição de regiões visuais antigas por volumes exteriores fictícios, perfil facetado, grão procedural e ornamentos discretos. Não são modelos funcionais nem projetos de fabricação.
+- Faca: nova forma visual alongada do ornamento/cabo; pistola: novo volume superior visual menos clássico; fuzil: volume exterior mais contínuo e compactação estética. Várias iterações descartadas por acabamento excessivamente plano, elementos sobrepostos ou bordas irregulares.
+- Prancha comparativa V8/V10 com render neutral clay sob câmera e enquadramento de estúdio equivalentes, normalização para exibição, e render dos materiais. Alteração é geométrica, não apenas recolor.
+- Exportados três GLBs visuais estáticos e gerador artístico. Godot 4.8 Compatibility headless: importações 3/3, 6/8/8 malhas. Verificação exclusivamente visual/importação, não gameplay, contato das mãos, animação ou desempenho. ZIP e prancha enviados. Ainda requer aprovação artística; não integrar como final.
+- Codex em pausa; sem alterações em produção ou retomada automática.
