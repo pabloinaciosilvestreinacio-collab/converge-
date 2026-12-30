@@ -13,3 +13,5 @@ Mudanças posteriores: acrescentar data, dono, evidência, decisão substituída
 | D08 | 2026-12-29 | Arquitetura: alterações de conexões do mapa escolhidas antes de cada rodada; mapa irregular e rotas alternativas. | Conceito aprovado; regras e balanceamento a testar |
 
 | D09 | 2026-12-29 | Meridian clássico: exatamente dois bombsites A/B, centro sem objetivo, corredores e distâncias espaciais ampliados; preservar alterações pré-rodada; depois partir para personagem. | Acordado |
+
+| D10 | 2026-12-30 | Catálogos modulares próprios de ataque/defesa e troca automática ao inverter os lados; independentes da aparência, refinando D02/D05. Ver [contrato](KITS_POR_LADO.md). | Conceito acordado; módulos adicionais, quantidade de rodadas e balanceamento a testar |
