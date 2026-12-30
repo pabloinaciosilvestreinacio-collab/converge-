@@ -12,7 +12,7 @@ FPS tático competitivo de rodadas, independente de Dead Case. Não battle royal
 ## Loop de rodada (hipótese de teste)
 Escolher aparência + kit -> planejar objetivo -> disputar o primeiro terminal -> reagir à rota revelada -> segundo objetivo ou conclusão da rodada -> feedback breve -> trocar kit/planejar nova tentativa. Objetivos, rodadas e papéis devem ter leitura instantânea. Meta inicial de partida 10–15 min a validar; uma vida por rodada é hipótese de partida, não compromisso definitivo.
 
-## Kits modulares universais
+## Kits modulares por lado (D10)
 Dois slots por jogador. Orçamento experimental 5 pontos, ECO 2 / ÂNCORA 3 / PRISMA 2 / FLUXO 2 (valores de mockup, não balanceamento definitivo).
 | Módulo | Função no jogo | Contrajogo a validar |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ Dois slots por jogador. Orçamento experimental 5 pontos, ECO 2 / ÂNCORA 3 / PR
 | ÂNCORA | Estabiliza temporariamente captura de objetivo. | Duração curta e contestação legítima. |
 | PRISMA | Tela visual abstrata temporária. | Sinalização e duração visíveis. |
 | FLUXO | Acelera brevemente interação com objetivo. | Custo de oportunidade e feedback. |
-O jogador escolhe pela configuração, não pelo personagem. Sem poderes exclusivos, vantagem por skin ou vantagem paga. Permitir combinações válidas e explicar custos, duração e limites com UI clara. Variáveis ajustáveis por dados; registrar mudança e resultados.
+O jogador escolhe pela configuração e pelo lado, não pelo personagem. Sem poderes exclusivos, vantagem por skin ou vantagem paga. **D10 (30/12/2026):** ataques e defesas têm catálogos próprios, com troca automática de catálogo na troca de lado. A tabela acima registra a base V20; a distribuição por lado, quatro módulos novos propostos e regras de troca estão no [contrato D10](KITS_POR_LADO.md). A quantidade de rodadas e os efeitos específicos são hipóteses para testes. Permitir combinações válidas e explicar custos, duração e limites com UI clara. Variáveis ajustáveis por dados; registrar mudança e resultados.
 
 ## Critérios de diversão
 O jogador consegue explicar objetivos sem manual, entende por que perdeu, identifica módulo ativo, aprende com a rodada, reconfigura kit por escolha e quer jogar de novo. Evitar complexidade artificial, espera prolongada, feedback obscuro e disparidades visuais. Medir em testes cegos gravados com consentimento; não inventar retenção.
