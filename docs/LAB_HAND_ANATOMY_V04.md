@@ -32,3 +32,11 @@ Pablo pediu prosseguir. Mantida a anatomia V04. Laboratório isolado de controle
 - Renders reais Blender com materiais originais; pacote de três malhas estáticas GLB para uso visual em jogo, com documentação de origem e licença. Godot 4.8 Compatibility: 3/3 verificações de importação visual passaram; avisos de cache/log sem impacto no teste. Não foi teste de desempenho, gameplay ou pose das mãos. Pistol ainda é clássica; buscar estética moderna coerente com conceitos originais se o usuário desejar.
 - Prancha V8 e três ZIPs entregues ao Pablo separadamente. Arte aguarda avaliação visual. Não alegar aprovação, integração, animações FPS ou física.
 - A pausa Codex permanece inalterada. Laboratório manual exclusivamente; C0–C2 não substituídos. Nenhuma alteração implementada no jogo de produção.
+
+
+## V9 — Linha Cobalto (29/12, 21h48 Fortaleza)
+- Feedback de Pablo: aprovou a qualidade/proporção visual V8 como referência, mas pediu remodelagem procedural original e identidade CONVERGE tecnológica. Enviou referências de faca elegante prata/azul e silhuetas de FPS contemporâneo; não copiar modelos ou marcas.
+- Laboratório manual V9: grafismos próprios gerados em código, desaturação e paleta grafite/cobalto/traço cobre, texturas de aparência baked para GLB, filetes decorativos 3D projetados na superfície visual. Malhas-base V8 preservadas; **não é remodelagem completa da silhueta**.
+- Três GLBs estáticos exportados; Godot 4.8 Compatibility: 3/3 importações com geometria decorativa (7 MeshInstance3D por asset). Render Blender entregue; ZIP com GLBs, scripts e licenças entregues. Não houve teste de gameplay, animações dessas variantes, nem desempenho.
+- Próxima avaliação artística: exterior mais autoral e moderno, não mero recolor; ver especialmente a pistola clássica. Ensaio extra de emblemas facetados permanece experimental, não integrado.
+- Codex e retomada automática continuam pausados. Nenhum trabalho de produção alterado; manter C0–C2.
