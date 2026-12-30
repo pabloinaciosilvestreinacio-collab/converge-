@@ -6,3 +6,12 @@ model_reasoning_effort = "medium"
 max_threads = 2
 default_subagent_model = "gpt-5.6-luna"
 default_subagent_reasoning_effort = "low"
+
+# Sculta oficial v0.6.0 — servidor local de modelagem no projeto.
+# O diretório inicial deve ser a raiz do checkout; o servidor confina seus arquivos a ela.
+[mcp_servers.sculta]
+command = "npx"
+args = ["-y", "-p", "sculta-3d@0.6.0", "sculta-mcp", "--root", "."]
+startup_timeout_sec = 60
+required = false
+enabled_tools = ["eval", "inspect", "tx", "export"]
