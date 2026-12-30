@@ -29,3 +29,6 @@ Antes de qualquer lote de animação de primeira pessoa, leia [REA e laboratóri
 
 ## Pesquisa técnica REA — referência VALORANT
 Consulte [estudo verificado](docs/REA_VALORANT_ESTUDO.md) na área do lote (dados, mapa, personagens, UI, animação, performance ou QA). Aplique somente princípios e critérios de aceite à arte e código originais do CONVERGE. Preserve o HOLD; não reabra trabalho nem tente acessar o cliente proprietário. Leia apenas a linha pertinente da matriz para economizar tokens.
+
+## REA disponível ao Codex
+Para inspeções relevantes de artefatos próprios/autorizados, use a skill [converge-rea](.agents/skills/converge-rea/SKILL.md) e o [guia de integração oficial](docs/REA_CODEX.md). Se o MCP/plug-in não estiver presente, use a CLI fixada na versão 7.1.0 sob demanda; confirme a execução real e registre a evidência. Não iniciar o jogo ou a produção para instalar/verificar a ferramenta. O supervisor controla o uso para evitar leituras redundantes e autoriza somente arquivos pertinentes. HOLD permanece válido.
