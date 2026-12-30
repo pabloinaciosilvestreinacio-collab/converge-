@@ -1,0 +1,10 @@
+# CONVERGE V22 — ação, cadência e recuperação visual
+
+30/12/2026. Laboratório privado derivado da V21, solicitado por Pablo. Referências: [gabarito de FPS](GABARITO_VISUAL_FPS.md) e [estudo de animação](REA_ANIMACAO_FPS.md), adotando leitura, ritmo e consistência do enquadramento, sem copiar valores, técnicas reais ou novos recursos proprietários.
+
+- Dez perfis fictícios configuráveis por dados; modos contínuo/toque, limitação de intervalo, carga/reserva local, recarga e cancelamento seguro ao trocar equipamento ou abrir menu. F6 repõe somente para treino. Estado por equipamento preservado na troca. Testes a 30 e 120 Hz e após atraso de quadro; sem disparos acumulados em rajada extra.
+- ION/ECHO: clipes de mãos e equipamento existentes preservados sem edição de malha, ajustando apenas velocidade de reprodução ao intervalo virtual; repetição reinicia o clipe, não acumula tweens de deslocamento. Outros oito modelos têm impulso conjunto cosmético e abaixar/levantar na recarga, não novas animações esqueléticas individuais. Faca mantém Swipe/SwipeAlt; kits V21 intactos.
+- Câmera com impulso transitório limitado, recuperação independente da entrada do mouse, retículo dinâmico, iluminação breve da arte e HUD de carga/reserva/estado. Ação apenas sobre os orbes abstratos do treino; sem dano competitivo, IA real ou multiplayer. Nenhuma calibração de equipamento real ou implementação física.
+- 112/112 verificações de ação, 102/102 regressões, 63/63 referências, 79/79 kits: 356 verificações headless. GIFs em câmera lenta são renderizações dos clipes 3D, não captura Godot. Validação gráfica no PC, equilíbrio, feedback sonoro e animações próprias adicionais pendentes. Não redistribuir arquivos de referência protegidos.
+
+Próximo gate: testar feedback da ação em gameplay real no PC, revisar continuidade visual em filmagem, preservar poses e integrar animações de gadgets modulares. Não confundir testes funcionais com aceite visual.
