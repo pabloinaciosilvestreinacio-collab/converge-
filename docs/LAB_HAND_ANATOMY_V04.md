@@ -60,3 +60,9 @@ Pablo explicitou que V9 parece PNG aplicado e requer redefinição real das form
 - Referências fornecidas por Pablo: faca Luxe e arte da Vandal de Valorant; preferência por pistola de perfil retangular. V11 é uma interpretação visual original em sólidos fechados, sem engenharia de armamento ou partes funcionais.
 - Arte estática com ornamentação vítrea; três GLBs importados no Godot 4.8 (20/11/13 malhas). Prancha e pacote entregues. Trata-se de blockout visual, não aprovação artística ou implementação final.
 - Produção e Codex continuam pausados; V10.1 preservada.
+
+### V12 — retomada das silhuetas de videogame
+
+- Pablo rejeitou a V11 por aparência de brinquedo; não integrar. V12 recupera a lâmina visual V10.1 com hilt ornamental revisto e substitui as duas silhuetas anteriores por malhas estáticas de game art do pacote Ultimate Guns de Quaternius, CC0 conforme manifesto/licença do FPS Mode. Acabamento grafite e microtextura exclusivamente estética.
+- Godot 4.8 importou os três GLBs (16/1/1 malhas). Comparativo e ZIP entregues. Escala de galeria; sem animação, integração, modelo funcional ou aprovação final. V8 e V10.1 preservadas.
+- Codex e produção em pausa.
