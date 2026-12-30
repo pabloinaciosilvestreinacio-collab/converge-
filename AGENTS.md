@@ -26,3 +26,6 @@ Ler [contrato de arquitetura](docs/ARQUITETURA_VARIAVEL.md) no lote de mapa/roda
 
 ## Animações FPS — evidência visual obrigatória
 Antes de qualquer lote de animação de primeira pessoa, leia [REA e laboratório visual](docs/REA_ANIMACAO_FPS.md). Preserve os modelos aprovados e valide a anatomia da mão digital em estudo neutro, depois em quadros e vídeo da própria arte. Não copiar arquivos proprietários nem inspecionar executáveis, memória ou anticheat de jogos externos. O REA local permanece ferramenta de pesquisa autorizada; esta regra não revoga o HOLD da produção.
+
+## Pesquisa técnica REA — referência VALORANT
+Consulte [estudo verificado](docs/REA_VALORANT_ESTUDO.md) na área do lote (dados, mapa, personagens, UI, animação, performance ou QA). Aplique somente princípios e critérios de aceite à arte e código originais do CONVERGE. Preserve o HOLD; não reabra trabalho nem tente acessar o cliente proprietário. Leia apenas a linha pertinente da matriz para economizar tokens.
