@@ -35,3 +35,6 @@ Para inspeções relevantes de artefatos próprios/autorizados, use a skill [con
 
 ## Sculta — modelagem 3D
 Quando houver lote autorizado de arte ou ambiente, consulte [Sculta no Codex](docs/SCULTA_CODEX.md) e a [skill oficial Sculta](.agents/skills/sculta/SKILL.md). Use o MCP fixado em 0.6.0 ou a CLI equivalente para geometria de jogo, props cosméticos fictícios não funcionais e cenário; revisão visual no Blender/Godot e REA complementar. Evite usar como substituto de rig humano, animação, arte aprovada ou para engenharia de dispositivos reais de dano. A instalação não revoga HOLD nem autoriza outras frentes.
+
+## Gabarito visual FPS aprovado
+Antes de qualquer alteração de viewmodel, ler [gabarito visual aprovado](docs/GABARITO_VISUAL_FPS.md). Validar a aplicação em arte original/licenciada; manter os arquivos proprietários isolados e o HOLD das demais frentes.
