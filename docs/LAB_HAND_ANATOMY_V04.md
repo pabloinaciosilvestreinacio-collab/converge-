@@ -48,3 +48,9 @@ Pablo explicitou que V9 parece PNG aplicado e requer redefinição real das form
 - Prancha comparativa V8/V10 com render neutral clay sob câmera e enquadramento de estúdio equivalentes, normalização para exibição, e render dos materiais. Alteração é geométrica, não apenas recolor.
 - Exportados três GLBs visuais estáticos e gerador artístico. Godot 4.8 Compatibility headless: importações 3/3, 6/8/8 malhas. Verificação exclusivamente visual/importação, não gameplay, contato das mãos, animação ou desempenho. ZIP e prancha enviados. Ainda requer aprovação artística; não integrar como final.
 - Codex em pausa; sem alterações em produção ou retomada automática.
+
+### V10.1 — revisão da direção visual
+
+- Pablo aprovou a direção V10 e pediu cabo visualmente maior na faca e detalhes superiores nas duas armas fictícias. Foram acrescentados ornamentos escultóricos não funcionais; o restante da direção visual V10 foi preservado.
+- Prancha renderizada e pacote de três GLBs estáticos entregues. Godot 4.8: importação visual 3/3 (6/11/11 malhas), sem testes de gameplay, animação ou integração.
+- Aguarda revisão artística. Codex e produção permanecem pausados.
