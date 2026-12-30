@@ -23,3 +23,6 @@ O [catálogo Converge_concepts](Converge_concepts/README.md) dá os IDs CV-C e l
 
 ## D08 — arquitetura variável obrigatória
 Ler [contrato de arquitetura](docs/ARQUITETURA_VARIAVEL.md) no lote de mapa/rodada. Incorporar configurações ao loop C2 e geometria C4. Vértice V02 rejeitado pelo usuário como layout simplista, não integrar como mapa final. Não confundir laboratório com produção.
+
+## Animações FPS — evidência visual obrigatória
+Antes de qualquer lote de animação de primeira pessoa, leia [REA e laboratório visual](docs/REA_ANIMACAO_FPS.md). Preserve os modelos aprovados e valide a anatomia da mão digital em estudo neutro, depois em quadros e vídeo da própria arte. Não copiar arquivos proprietários nem inspecionar executáveis, memória ou anticheat de jogos externos. O REA local permanece ferramenta de pesquisa autorizada; esta regra não revoga o HOLD da produção.
