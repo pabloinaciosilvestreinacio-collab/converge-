@@ -23,3 +23,6 @@ Primeira leitura: AGENTS.md, GDD, ROADMAP, QA_ACEITE, HANDOFF e decisões. Pesqu
 ## Conceitos por perfil
 
 [Catálogo mestre e índices por agente](../../Converge_concepts/README.md). Cada skill e perfil deve consultar os conceitos pertinentes e registrar IDs e prova. Os agentes não estão executando automaticamente; aplicar no próximo lote autorizado.
+
+## Ferramenta transversal REA
+A [skill converge-rea](../../.agents/skills/converge-rea/SKILL.md) é adicional, sem criar outro agente. Pesquisa, arte/animação e QA podem usar o REA oficial sob demanda para inspeção de artefatos autorizados. Leia [guia de instalação e fallback](../REA_CODEX.md). Não iniciar produção enquanto HOLD.
