@@ -54,3 +54,9 @@ Pablo explicitou que V9 parece PNG aplicado e requer redefinição real das form
 - Pablo aprovou a direção V10 e pediu cabo visualmente maior na faca e detalhes superiores nas duas armas fictícias. Foram acrescentados ornamentos escultóricos não funcionais; o restante da direção visual V10 foi preservado.
 - Prancha renderizada e pacote de três GLBs estáticos entregues. Godot 4.8: importação visual 3/3 (6/11/11 malhas), sem testes de gameplay, animação ou integração.
 - Aguarda revisão artística. Codex e produção permanecem pausados.
+
+### V11 — novo estudo de silhuetas
+
+- Referências fornecidas por Pablo: faca Luxe e arte da Vandal de Valorant; preferência por pistola de perfil retangular. V11 é uma interpretação visual original em sólidos fechados, sem engenharia de armamento ou partes funcionais.
+- Arte estática com ornamentação vítrea; três GLBs importados no Godot 4.8 (20/11/13 malhas). Prancha e pacote entregues. Trata-se de blockout visual, não aprovação artística ou implementação final.
+- Produção e Codex continuam pausados; V10.1 preservada.
