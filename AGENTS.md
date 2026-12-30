@@ -7,7 +7,7 @@ Em cada nova sessão, leia [GDD](docs/GDD.md), [roadmap](docs/ROADMAP.md), [cont
 
 ## Produto e regras não negociáveis
 - 3D cartunesco adulto, identidade original, grafite/azul elétrico/cobre. Nunca copie nomes, personagens, poderes, mapas, interfaces ou logos de jogos existentes. As referências indicam legibilidade, qualidade e princípios, não reprodução.
-- Diferencial: dois módulos universais intercambiáveis, orçamento comum, independentes da aparência. Modo Circuito com terminais encadeados; 2v2/3v3 primeiro, 5v5 e modo clássico depois. Não criar classes fixas, pay-to-win, loja, ranqueada ou dezenas de mapas antes de provar retenção.
+- Diferencial: dois módulos intercambiáveis por lado, orçamento comum, independentes da aparência. **D10**: catálogos próprios de ataque/defesa com troca automática de lado; ler [contrato de kits por lado](docs/KITS_POR_LADO.md) em todo lote de módulos ou rodadas. Modo Circuito com terminais encadeados; 2v2/3v3 primeiro, 5v5 e modo clássico depois. Não criar classes fixas, pay-to-win, loja, ranqueada ou dezenas de mapas antes de provar retenção.
 - Preserve decisões aprovadas, diferencie hipóteses, protótipo e aceite. Não apresente maquete, render, teste sintético ou perfil de agente como jogo pronto.
 - Backlog para PC modesto; Godot 4/GDScript e Compatibility são direção inicial, não benchmark. Escopo: primeiro loop local testável, depois rede. Recursos e colisões de gameplay consistentes; visuais não alteram hitboxes.
 - Usar apenas assets originais ou com licença adequada, registrando origem, autor, licença, alterações e uso/redistribuição. Não copie música, assets, mapas ou nomes de jogos. Não publique material privado, credenciais ou arquivos sem autorização.
