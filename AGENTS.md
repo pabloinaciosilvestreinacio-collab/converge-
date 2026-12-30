@@ -32,3 +32,6 @@ Consulte [estudo verificado](docs/REA_VALORANT_ESTUDO.md) na área do lote (dado
 
 ## REA disponível ao Codex
 Para inspeções relevantes de artefatos próprios/autorizados, use a skill [converge-rea](.agents/skills/converge-rea/SKILL.md) e o [guia de integração oficial](docs/REA_CODEX.md). Se o MCP/plug-in não estiver presente, use a CLI fixada na versão 7.1.0 sob demanda; confirme a execução real e registre a evidência. Não iniciar o jogo ou a produção para instalar/verificar a ferramenta. O supervisor controla o uso para evitar leituras redundantes e autoriza somente arquivos pertinentes. HOLD permanece válido.
+
+## Sculta — modelagem 3D
+Quando houver lote autorizado de arte ou ambiente, consulte [Sculta no Codex](docs/SCULTA_CODEX.md) e a [skill oficial Sculta](.agents/skills/sculta/SKILL.md). Use o MCP fixado em 0.6.0 ou a CLI equivalente para geometria de jogo, props cosméticos fictícios não funcionais e cenário; revisão visual no Blender/Godot e REA complementar. Evite usar como substituto de rig humano, animação, arte aprovada ou para engenharia de dispositivos reais de dano. A instalação não revoga HOLD nem autoriza outras frentes.
